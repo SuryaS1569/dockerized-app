@@ -1,0 +1,51 @@
+Dockerized App
+
+This project demonstrates a simple Dockerized full-stack application with separate frontend and backend services. It's structured for clarity, scalability, and ease of deployment using Docker Compose.
+
+🧱 Project Structure
+
+├── Backend/           # Python-based backend (e.g., Flask, FastAPI)
+├── Frontend/          # React or HTML/CSS/JS frontend
+└── docker-compose.yaml
+
+🚀 Getting Started
+
+Prerequisites
+
+Docker
+
+Docker Compose
+
+Run the App
+
+docker compose up --build
+
+Frontend: http://localhost:3000
+
+Backend: http://localhost:8000
+
+🛠️ Technologies Used
+
+Frontend: HTML, CSS, JavaScript
+
+Backend: Python
+
+Containerization: Docker, Docker Compose
+
+📂 How It Works
+
+The backend is exposed on port 8000.
+
+The frontend is exposed on port 3000 and depends on the backend.
+
+Both services are defined in docker-compose.yaml.
+
+📌 Notes
+
+Make sure ports 3000 and 8000 are free before running.
+
+You can customize the services by editing the Dockerfile in each folder.
+
+📄 License
+
+This project is open-source and available under the MIT License.
